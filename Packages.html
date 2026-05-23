@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Izudin – Departure Flights</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="packages.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="logo">Izudin<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Destinations</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Packages</a></li>
+      <li><a href="#">Contacts</a></li>
+    </ul>
+    <button class="btn-book">Book Now</button>
+  </div>
+</nav>
+
+<!-- PAGE -->
+<div class="page">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Flight details</h2>
+
+    <div class="form-group">
+      <label>From</label>
+      <input type="text" placeholder="Departure city">
+    </div>
+    <div class="form-group">
+      <label>To</label>
+      <input type="text" placeholder="Destination city">
+    </div>
+    <div class="form-group">
+      <label>Departure Date</label>
+      <input type="date">
+    </div>
+    <div class="form-group">
+      <label>Passengers</label>
+      <input type="number" min="1" placeholder="1">
+    </div>
+    <button class="btn-select">Select flight</button>
+
+    <hr class="divider">
+
+    <div class="filter-section">
+      <h3>Class</h3>
+      <div class="checkbox-group">
+        <label class="checkbox-item">
+          <input type="checkbox" checked>
+          <span class="box"></span>
+          <span>Economy class</span>
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox">
+          <span class="box"></span>
+          <span>Business class</span>
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox">
+          <span class="box"></span>
+          <span>First class</span>
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox">
+          <span class="box"></span>
+          <span>Premium Economy</span>
+        </label>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="filter-section">
+      <h3>Flight Type</h3>
+      <div class="checkbox-group">
+        <label class="checkbox-item">
+          <input type="checkbox" checked>
+          <span class="box"></span>
+          <span>Round trip</span>
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox">
+          <span class="box"></span>
+          <span>Multi-city</span>
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox">
+          <span class="box"></span>
+          <span>Flexible dates</span>
+        </label>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="filter-section">
+      <h3>Price Range</h3>
+      <div class="price-range-labels">
+        <span>$420</span>
+        <span>$16,000</span>
+      </div>
+      <input type="range" min="420" max="16000" value="6000">
+    </div>
+
+    <hr class="divider">
+
+    <div class="filter-section">
+      <h3>Seat Selection</h3>
+      <div class="seat-grid">
+        <div class="seat available">A1</div>
+        <div class="seat available">A2</div>
+        <div class="seat available">B1</div>
+        <div class="seat available">B2</div>
+        <div class="seat taken">C1</div>
+        <div class="seat taken">C2</div>
+        <div class="seat available">D1</div>
+        <div class="seat taken">D2</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <div class="results-header">
+      <p>Showing Results for</p>
+      <h1>Departure flights</h1>
+    </div>
+
+    <!-- Card 1 -->
+    <div class="flight-card">
+      <div class="card-header">
+        <span class="flight-id">Flight 1234</span>
+        <button class="dismiss">✕</button>
+      </div>
+      <div class="flight-row">
+        <div class="time-block">
+          <div class="time">00:15</div>
+          <div class="airport">AUH</div>
+        </div>
+        <div class="flight-path">
+          <div class="departure-label">Departure Time 10:00 AM</div>
+          <div class="path-line">
+            <div class="dot"></div>
+            <div class="line"></div>
+            <div class="dot"></div>
+          </div>
+          <div class="duration">10h 20m</div>
+          <div class="stop-badge">1 stop</div>
+        </div>
+        <div class="time-block">
+          <div class="time">00:15</div>
+          <div class="airport">AUH</div>
+        </div>
+        <button class="select-btn">Select flight</button>
+      </div>
+      <div class="card-footer">
+        <div>
+          <div class="route-label">Abu Dhabi → Bombay</div>
+          <div class="date-label">Monday, 21 August</div>
+        </div>
+        <div class="airline-info">
+          <div class="airline-item">
+            <div class="airline-name">Aerobus (247)</div>
+            <div class="airline-sub">dhicho 46</div>
+          </div>
+          <div class="airline-item">
+            <div class="airline-name">Aerobus (247)</div>
+            <div class="airline-sub">Munnu Bic.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="flight-card">
+      <div class="card-header">
+        <span class="flight-id">Flight 1234</span>
+        <button class="dismiss">✕</button>
+      </div>
+      <div class="flight-row">
+        <div class="time-block">
+          <div class="time">00:15</div>
+          <div class="airport">AUH</div>
+        </div>
+        <div class="flight-path">
+          <div class="departure-label">Departure Time 10:00 AM</div>
+          <div class="path-line">
+            <div class="dot"></div>
+            <div class="line"></div>
+            <div class="dot"></div>
+          </div>
+          <div class="duration">10h 20m</div>
+          <div class="stop-badge">1 stop</div>
+        </div>
+        <div class="time-block">
+          <div class="time">00:15</div>
+          <div class="airport">AUH</div>
+        </div>
+        <button class="select-btn">Select flight</button>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="flight-card">
+      <div class="card-header">
+        <span class="flight-id">Flight 1234</span>
+        <button class="dismiss">✕</button>
+      </div>
+      <div class="flight-row">
+        <div class="time-block">
+          <div class="time">00:15</div>
+          <div class="airport">AUH</div>
+        </div>
+        <div class="flight-path">
+          <div class="departure-label">Departure Time 10:00 AM</div>
+          <div class="path-line">
+            <div class="dot"></div>
+            <div class="line"></div>
+            <div class="dot"></div>
+          </div>
+          <div class="duration">10h 20m</div>
+          <div class="stop-badge">1 stop</div>
+        </div>
+        <div class="time-block">
+          <div class="time">00:15</div>
+          <div class="airport">AUH</div>
+        </div>
+        <button class="select-btn">Select flight</button>
+      </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination">
+      <button class="page-btn active">1</button>
+      <button class="page-btn">2</button>
+      <button class="page-btn">3</button>
+      <div class="page-dots">···</div>
+      <button class="page-btn">36</button>
+    </div>
+  </main>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo">Izudin<span>.</span></div>
+      <div class="footer-links">
+        <a href="#">Destination</a>
+        <a href="#">Package</a>
+        <a href="#">About</a>
+        <a href="#">Contact Me</a>
+        <a href="#">Home</a>
+      </div>
+      <div class="newsletter">
+        <input type="email" placeholder="Enter your email address">
+        <button>Subscribe</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Sales and Refunds</a>
+        <a href="#">Legal</a>
+      </div>
+      <div class="social-links">
+        <button class="social-btn">📸</button>
+        <button class="social-btn">📘</button>
+        <button class="social-btn">🐦</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
